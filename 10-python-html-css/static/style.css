@@ -1,0 +1,57 @@
+/* ZERAR AS CONFIGURAÇÕES DO NAVEGADOR. */
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.pagina-1 {
+    background-image: url('img/bg-index.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    min-height: 100vh;
+}
+
+.pagina-2 {
+    background-image: url('img/bg-serviços.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    min-height: 100vh;
+}
+
+.pagina-3 {
+    background-image: url('img/bg-sobre.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    min-height: 100vh;
+}
+
+/* MUDA SOMENTE O TÍTULO. */
+h1 {
+    font-size: 40px;
+    font-family: Verdana;
+    color: white;
+    text-align: center;
+}
+
+h1 span {
+    color: blue;
+}
+
+/* MUDA SOMENTE O TEXTO NO PARÁGRAFO */
+p {
+    font-size: 14px;
+    color: red;
+}
+
+/* ADICIONA BORDA AO BOTÃO */
+button {
+    display: block;
+    margin: 1px auto;
+}
