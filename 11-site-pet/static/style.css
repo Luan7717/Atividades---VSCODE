@@ -1,0 +1,57 @@
+/* RESET DO NAVEGADOR. */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.body-index {
+    background-image: url('../static/img/fundo_petshop_1920x1080_v2.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    min-height: 100vh;
+}
+
+h1 {
+    text-align: center;
+    font-size: 60px;
+    font-family: system-ui, -apple-system;
+}
+
+nav {
+    text-align: center;
+    position: fixed;
+    width: 100%;
+    top: 0;
+}
+
+footer {
+    text-align: center;
+    position: fixed;
+    width: 100%;
+    bottom: 0;
+}
+
+img {
+    display: flex;
+    max-width: 40%;
+    height: auto;
+    margin: 110px auto;
+}
+p {
+    text-align: center;
+    font-size: 15px;
+    color: rgb(97, 97, 236)
+}
+
+button {
+    display: block;
+    margin: 1px auto;
+}
+
+.pagina-2 {
+    background-image: url('');
+}
